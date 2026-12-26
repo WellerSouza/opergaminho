@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O Pergaminho — notícias do mundo bruxo</title>
+  <meta name="description" content="App de fãs, não oficial, com as notícias da série, dos livros, do elenco e dos jogos do mundo bruxo.">
+  <meta name="theme-color" content="#5A1416">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- GOOGLE ADSENSE: depois de aprovado, troque ca-pub-XXXXXXXX pelo seu código e tire o comentário.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+</head>
+<body>
+
+<!-- ============ TELA DE LOGIN ============ -->
+<section id="tela-login" class="tela" hidden>
+  <div class="login-topo">
+    <div class="marca marca-grande">
+      <span class="brilho" aria-hidden="true" style="animation-delay:-.08s"></span>
+      <span class="brilho" aria-hidden="true" style="animation-delay:-.2s"></span>
+      <img class="pena" src="icons/pena.svg" alt="" aria-hidden="true" style="animation-delay:-.34s">
+      <span class="marca-nome">O PERGAMINHO</span>
+    </div>
+    <p class="login-sub">As notícias do mundo bruxo, todos os dias</p>
+  </div>
+
+  <form id="form-login" class="login-caixa" novalidate>
+    <h1 id="titulo-form">Entrar</h1>
+    <label for="email">E-mail</label>
+    <input id="email" type="email" autocomplete="email" placeholder="voce@email.com" required>
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" autocomplete="current-password" placeholder="mínimo 6 caracteres" minlength="6" required>
+    <button type="button" id="btn-esqueci" class="link-btn direita">Esqueci minha senha</button>
+
+    <p id="msg-login" class="msg" role="alert"></p>
+
+    <button type="submit" id="btn-entrar" class="btn-principal">Entrar</button>
+
+    <div class="divisor"><span>ou</span></div>
+    <button type="button" id="btn-google" class="btn-secundario">Continuar com Google</button>
+    <button type="button" id="btn-visitante" class="btn-secundario">Ler sem conta</button>
+
+    <p class="centro">
+      <span id="txt-alternar">Novo por aqui?</span>
+      <button type="button" id="btn-alternar" class="link-btn forte">Criar conta grátis</button>
+    </p>
+    <p class="aviso">App de fãs, não oficial. Sem vínculo com Warner Bros., HBO ou a autora.</p>
+  </form>
+</section>
+
+<!-- ============ TELA PRINCIPAL ============ -->
+<section id="tela-app" class="tela" hidden>
+  <header class="topo">
+    <button id="btn-menu" class="icone-btn" aria-label="Abrir menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="marca">
+      <span class="brilho" aria-hidden="true" style="animation-delay:-.06s"></span>
+      <span class="brilho" aria-hidden="true" style="animation-delay:-.18s"></span>
+      <img class="pena" src="icons/pena.svg" alt="" aria-hidden="true" style="animation-delay:-.3s">
+      <span class="marca-nome">O PERGAMINHO</span>
+    </div>
+    <button id="btn-atualizar" class="icone-btn" aria-label="Atualizar notícias">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+    </button>
+  </header>
+
+  <nav id="categorias" class="categorias" aria-label="Categorias"></nav>
+
+  <main id="conteudo">
+    <!-- Aba Notícias -->
+    <div id="aba-noticias" class="aba">
+      <div id="contagem" class="contagem" hidden></div>
+      <div id="lista" aria-live="polite"></div>
+      <p id="atualizado" class="atualizado"></p>
+    </div>
+
+    <!-- Aba Salvos -->
+    <div id="aba-salvos" class="aba" hidden>
+      <h2 class="titulo-aba">Notícias salvas</h2>
+      <div id="lista-salvos"></div>
+    </div>
+
+    <!-- Aba Apoiar -->
+    <div id="aba-apoiar" class="aba" hidden>
+      <h2 class="titulo-aba">Apoie O Pergaminho</h2>
+      <p class="texto">O app é gratuito e feito por fã. Se ele te ajuda a ficar por dentro, você pode apoiar:</p>
+      <div class="card-apoio">
+        <h3>Pix</h3>
+        <p class="texto">Qualquer valor ajuda a manter o app no ar.</p>
+        <button id="btn-pix" class="btn-principal">Copiar chave Pix</button>
+      </div>
+      <div class="card-apoio">
+        <h3>Apoio mensal</h3>
+        <p class="texto">Apoiadores mensais ganham o selo de Apoiador e acesso antecipado às novidades.</p>
+        <a id="link-apoio" class="btn-secundario" href="#" target="_blank" rel="noopener">Apoiar no Apoia.se</a>
+      </div>
+      <div class="card-apoio">
+        <h3>Lojinha do fã</h3>
+        <p class="texto">Livros e produtos licenciados. Comprando por aqui, o app ganha uma pequena comissão e você não paga nada a mais.</p>
+        <div id="afiliados"></div>
+      </div>
+    </div>
+
+    <!-- Aba Perfil -->
+    <div id="aba-perfil" class="aba" hidden>
+      <h2 class="titulo-aba">Perfil</h2>
+      <p class="texto" id="perfil-info"></p>
+      <button id="btn-instalar" class="btn-principal" hidden>Instalar o app no celular</button>
+      <p class="texto pequeno" id="dica-ios" hidden>No iPhone: toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p>
+      <button id="btn-sair" class="btn-secundario">Sair</button>
+      <p class="aviso">App de fãs, não oficial. Sem vínculo com Warner Bros., HBO ou a autora. As notícias pertencem aos sites de origem; aqui mostramos só o título e o link.
+        <br><a href="privacidade.html">Política de privacidade</a></p>
+    </div>
+  </main>
+
+  <!-- Espaço do anúncio (AdSense). Fica escondido até você colar seu código. -->
+  <aside id="anuncio" class="anuncio" aria-label="Publicidade" hidden>
+    <!--
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </aside>
+
+  <nav class="rodape" aria-label="Navegação principal">
+    <button data-aba="noticias" class="ativo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>Notícias</button>
+    <button data-aba="salvos">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Salvos</button>
+    <button data-aba="apoiar">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Apoiar</button>
+    <button data-aba="perfil">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Perfil</button>
+  </nav>
+</section>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
