@@ -18,7 +18,7 @@ export const firebaseConfig = {
 */
 
 // 2) PIX para doações (sua chave: e-mail, celular ou chave aleatória).
-export const CHAVE_PIX = "SUA-CHAVE-PIX-AQUI";
+export const CHAVE_PIX = "f8ec4fb2-0518-4e4c-a269-536bb618f674";
 
 // 3) Link da sua página de apoio mensal (Apoia.se, Catarse, Ko-fi...). Vazio = esconde o botão.
 export const LINK_APOIO = "";
