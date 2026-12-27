@@ -1,11 +1,88 @@
 {
- "atualizado": "2026-12-27T00:53:02.218643+00:00",
+ "atualizado": "2026-12-27T07:19:14.175884+00:00",
  "noticias": [
+  {
+   "titulo": "‘Harry Potter’ and the Curse of the Former Fan",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzEyeTlQbHBJUnhVaEo5dWNIc1NYOGNKOHdfUjF0dm1PNUQyMGVXWUxXNXpwX204R0dDZW4zMFdKS2pCUndmbzd4MnFBX1phdS00a3ItZW91QWE2V3J2eHVpMG5mYkFFajlXZFZRekhwem9GdGZRSHR2UFVvVjFxRnd6YUxQdHB3aERuRGgyZm5RWklQSWR6ODlRV1VrcWwtMHc1U1N3?oc=5",
+   "fonte": "The New York Times",
+   "data": "2026-12-27T07:07:21+00:00",
+   "categoria": "geral"
+  },
+  {
+   "titulo": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDFiMnZQWFQwNEJYbTZ6cUdnaUlIUnM4Sy1tOU8yNXlkU2Y4SVpwenVnRTlXd1lDel9WdUwxZWtVUXZuNzNzTVlCVDVPeUQ3Y2pxTFAyamxWQTVBanltTXBlYjBSbFd3ZU52bmJOUGlCVjFCOXJjOXFJLWd3UXBPQjZVQVFldnpabUszSVdjU0JfQXVTWWxxSDIzazhIc0RtbkRDQkVHcjI4bTNXUHUtYkdNQ0k5TmZTTFJPMU1mZw?oc=5",
+   "fonte": "Metrópoles",
+   "data": "2026-12-27T07:00:00+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Erika Hilton critica J.K. Rowling e sugere pirataria para ver a nova série de Harry Potter",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LZUZYdWJfRkxnVmx0a3ZucF9MRGdndWhQZkEtU2Q1MW03NUNrTVBBbGRRTHVzUFpSdTJNUE9SaTVWSDBqTmwwYk9rcHc0TDh3d0dPeUdNaFgySGUwdlprdWdhSmtwcVBPb0JTVlBZWDZMdWlOcTItVDlRUQ?oc=5",
+   "fonte": "Diário da Manhã",
+   "data": "2026-12-27T07:00:00+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3NTN0ViNTl3MlZnWHA3R2E1MmVCZE5wUWJSN2hoSGpaYW1SeEYtZzJjOWl1cmlYNUhDX0syZU9vNEoxUjJyQWZpVXVSUkhFQTFvNEx6TUFianY5RUUtWGZlbXc5ck5iTzByTnhGLXNkX2xLVU43THhyczRySDJLYWp5bEQzampkTklSU2o4UjM5eW0xS205S3BLR1BRMWQ2?oc=5",
+   "fonte": "The New York Times",
+   "data": "2026-12-27T06:47:11+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Harry Potter: episódio 3 estreia na HBO com aula de Poções",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2RjRkQwSHV5a0haTHZuNm14OS1rNk12V1IyTnA1T21VRTM5a3k4Yk14bjl5Nk9ZOHRqczRtaDBvb1ladkJtM3Q0QnFTTExmem5CQjdfMWhaZ196OXRJc2Q1VkJIVFNOQUtBaFRBUHpMM2ZlNHJncVp5NkVVYmV2czNnZUEzMDB6c3F0dWtmWUdrblJ6SUdrYWpVRUQ3LUJ3QTlxNjR3aW5lODJmakE?oc=5",
+   "fonte": "TV Sim Brasil",
+   "data": "2026-12-27T06:41:27+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Harry Potter and the Volatile Discourse",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmFhdkF5bGhteGRQaWNPcWlnYWZhMG8tNFdDYk0wdVJxNk9PY3Q2Y1hMWVdycXplTkowb285TURfdmN3dTYyR09IT1ZfNHctcHExbUlzbFpjNVBmY09rTF85Wi1HMWhwTGg0UWV5LXllZ1BONnk0a3RaWFlXZmxYSmhWOEQzT1dfMUNLaE9jVDJSOUdS?oc=5",
+   "fonte": "The New York Times",
+   "data": "2026-12-27T05:30:42+00:00",
+   "categoria": "geral"
+  },
+  {
+   "titulo": "How HBO Made ‘Harry Potter and the Philosopher’s Stone’",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHRaRHc3TU8yZUFJcjU1clhaUkVZZm04QVlQMHdKT2R6LUZmbUJLZTlzR0hTTmhQRFoyN0hRSTFFTXlJc2VXTHk4Yl9XajlOcDFOejU1cWhhSFpFelhBZ2VwY3Fham41bTZodlVIclluZTh2MkRad3pKaXdjd3ZiSldzaXY?oc=5",
+   "fonte": "The New York Times",
+   "data": "2026-12-27T05:01:09+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Harry Potter retorna em série com a missão de renovar o legado",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbDFycjd3bkZRcFJFd2VhVnRORU0zaVc2T0hYQVJlSl9xS3ZGWW5PRDc0ZzhIQlVRdXJBaS11QzhMelRZQ29lR1FfTUhRVnZhREVBMUV4MW5wRDJrQl9fOVlZUVVjUTdoRTB6ZGZGWEJFM19FTkdqYkNhNlpPSUx4UWJyNkpqcThCemtHMVVmUXpnSENQQklaVnZVMHhOVnV1Z0dVaEEteDhSb2xhY0NaUFhTV3FBSmZFSC0yYWZ3N0F2RGw3OXBBLXdQV1Rud0lmUW1YWmljOEtMQ0pnS3JJ?oc=5",
+   "fonte": "Estadão",
+   "data": "2026-12-27T04:21:31+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Segredos e curiosidades do set da nova série de Harry Potter",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm5tZTRoTUdOaXdUU2dnRldnOHg3eUwwb2tVQmV0ODRrZVhfNUVFdTVwVGNsc0ptcTViU0VSRGViVm0xT3J0RVYtZ01VTUtyZlhzalJUTjNDU1MzX3Bqdl9aR19sbFBDUnZ5U011WW45cnM1a190ZzNtSUdjZDJnVzh4aTdwY3JrNHlRUUI2MzFJMTNpTUdYUThIcnY5ckNxY19pUWhTRkhNeDRudnF5SlU4eElMclh5aW5FYldjbzhTRld6Wkc4enJoR2VkS2ZWejlxZDBPRGgycWRXSno4?oc=5",
+   "fonte": "Estadão",
+   "data": "2026-12-27T02:02:19+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Does the Sorting Hat sing in HBO's Harry Potter? What episode 2 does with the song the movies cut",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOendORnIwVnFaYmZaZG9yU3VreHBHejhXSm1WTVhuU0RIdHp0VmlDcWhDQWQwZmtLUk5udWRDSC1QWUJ5SUpqUU9Zek9ZX0wxOVk3QV93cWhUNFFIVy1pc0ZFXzREaEZYS3lqYTNpektJNTNlMWsxb2IyOW94Qzc0ZGk0RFNUOGRfUTZCRHgySW5FQXN6dWRBZThHc1RHRWF5dEhOaUFKS3VYc0U?oc=5",
+   "fonte": "Nacionale",
+   "data": "2026-12-27T01:40:24+00:00",
+   "categoria": "serie"
+  },
   {
    "titulo": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmFJRmkzMmdnQWsydVY1MUlsOEZSUTl0eW1ZN0t0U1ZmT0RpWFo3MXZDUWZVZlFjeFNyRHFEeXM1bHczZWpYYUo1VmZLandlX3NQTDFVSDBpNlpkUDVHakdiYjRnUG5ucnhHTFkzMzBiV0lsLUU0ckstWGFqNW5kMlBLd203Y3FpandxTlZjYnJhZll6dWgw?oc=5",
    "fonte": "Variety",
    "data": "2026-12-27T00:48:00+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "Who voices the Sorting Hat in HBO's Harry Potter? David Threlfall, Frank in the UK Shameless",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTG5qZUhMZnlLZFIxUVRkMGc1Z2MwZURBZ0xaU2UwSHZvRWpaRFBKYkItVmJlZXRhZ1VrLXdpUFhUbjdZMnQ2b1E5WjBqTEdDMUxYUVhOeVlFbERodkc4ZnZLZFNaYzh2WUlvZ05JUUU0TXh2WUI5WkhELUxCWWE2VGxsSXRvQUN4djJZV1BTUVFYbWNDUXlzMTJScWxfQ0k5aHJYa0JjeEIxRDBLMVVISkExY29TQVBMbldZ?oc=5",
+   "fonte": "Nacionale",
+   "data": "2026-12-27T00:38:56+00:00",
    "categoria": "serie"
   },
   {
@@ -44,17 +121,17 @@
    "categoria": "geral"
   },
   {
-   "titulo": "‘Harry Potter’ and the Curse of the Former Fan",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzEyeTlQbHBJUnhVaEo5dWNIc1NYOGNKOHdfUjF0dm1PNUQyMGVXWUxXNXpwX204R0dDZW4zMFdKS2pCUndmbzd4MnFBX1phdS00a3ItZW91QWE2V3J2eHVpMG5mYkFFajlXZFZRekhwem9GdGZRSHR2UFVvVjFxRnd6YUxQdHB3aERuRGgyZm5RWklQSWR6ODlRV1VrcWwtMHc1U1N3?oc=5",
-   "fonte": "The New York Times",
-   "data": "2026-12-26T23:37:21+00:00",
-   "categoria": "geral"
-  },
-  {
    "titulo": "Who Plays Professor McGonagall In HBO's Harry Potter TV Series?",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZWlN0X28zbFZGOVg0STV2VGExSUYwbXBkNlRFQ2hpVXRpaDQ0WENxbmw1Z2QzbzVlRlBuMU9iemVURXpacUJCbGJVUGNpTVU1RXp3eTFhQ2E2Y0tvODBLM3VRQ3RZUU9scHc?oc=5",
    "fonte": "IMDb",
    "data": "2026-12-26T23:35:38+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "J.K. Rowling, family react to HBO’s new ‘Harry Potter’ series",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2pKbmZyQ0FuNE4tWEJORTZqNUFWYWZSOUtrUWN2eUp0X2M4SlhqNnVsWVhEOHNtb2p4ejVPdExicEF2RDRnNG9BeVNjdzFBRUlWWHJ0VTE3QlVqOVBYLTNwLXNYYzJtdEdZSC1lczhGcE5LeHQ1WFRCcXpnd01MSHM3RzZqT1Zna0hBM2piNkRxQ2RXbjhv0gGrAUFVX3lxTFBkZU1vbDJCNzRJUnMtMHhDYldVc0ZqemUtOUJKMThkSUFWVFlmQVE0aDBYZG0xNGxHdGxXSXJHMVloQjNEdkFBM08tUTE5ZlAwdXBoajI3WnNwbFlJQk1DTnpMZ0tDOGJFYmR5MVEwQ2VpM24zYi14WFhHcktULXBwd3BCWjM1MkZkRDdoa0JqaVN1VF8zSVR1Vko3Yml2MkxCQ0F6cHlHOTF2VQ?oc=5",
+   "fonte": "AL.com",
+   "data": "2026-12-26T23:32:00+00:00",
    "categoria": "serie"
   },
   {
@@ -79,10 +156,24 @@
    "categoria": "jogos"
   },
   {
+   "titulo": "HBO’s Harry Potter Sets Up The Peter Pettigrew Twist With 2 Hidden Details",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16VmNnUnk3OG5QRWlFZC1nUHpqR2ZyeElBZTlnaVRObENXX0xydjBMek1FZHhLZUNGbXYtMGYweUQ2YTVGbFJQajFkS1pJQ3JTRXdTYXo3aFBBNUpzLW9xTWhNeUxsc0Z4OEZrVXFzLTlkU1dzMnA4WUlWOA?oc=5",
+   "fonte": "ScreenRant",
+   "data": "2026-12-26T22:46:18+00:00",
+   "categoria": "serie"
+  },
+  {
+   "titulo": "J.K. Rowling deseja morte de internauta e causa revolta nas redes",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUx0WE8yMk5RNEl0SmhYYkN3eDhMNUd5U0Q3aWhPWVk1LXV3dV9rOXdzY1NvSlBZSDNXa2xMQm10eG1ndzhQNkUyTktRXzVMRDR5YUNZQmZjZ2pDUG9sMGpYbGNnQ0oyakVIZG5PR1A0WGUwejlhY3FIQzRqQXpkT21LRjdjN1I1ajNudkF1eklMZDBUS1FIYlNVaFRJMEtpRFJhSHhCcw?oc=5",
+   "fonte": "Metrópoles",
+   "data": "2026-12-26T22:43:00+00:00",
+   "categoria": "geral"
+  },
+  {
    "titulo": "J.K. Rowling slams original ‘Harry Potter’ films as new HBO series drops: ‘This time, we did it right’",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlFhUmhwanFGYk9IY3VsZ3lqcDFjVEhEZ2JLdHJaekN1WnhYZnV1MnVjRXdtUGNjTnN1YlRtMzllV2I2akhUcEZRREhoSkJGV25za19YTnBWS2R0cUlNZV9kMzdSOGxkdno2Ukw4WkpIRmFhcGk0c1ZlYXJ4Zl94VzhUNzNfeGRSVUlqUnBFUU5tVGJpRmVaU2xwdzdrS1M3NEZjdXdVUEYzZXJTTm81bUNYLWlDUQ?oc=5",
-   "fonte": "Page Six",
-   "data": "2026-12-26T22:25:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODEyLUFQUVY5X1NNbzZwTEJkWlI4aFVVZ25RaDFpM3RiQlBELWg3cExlbGpIUHBtejFJeXZPVzVCVV9Fc0VlTWxpRUJpSk9uOVlJSmtDSjdEUWdpNUNITWpBYUp2MEV2ak9BSmFnR3NOSE1IZG5zX3pHa2I0WkJJWm9lamJxQmJiVGd1X2pBQmRkZ2s?oc=5",
+   "fonte": "Yahoo",
+   "data": "2026-12-26T22:25:13+00:00",
    "categoria": "serie"
   },
   {
@@ -135,6 +226,13 @@
    "categoria": "serie"
   },
   {
+   "titulo": "HBO's Harry Potter series tries to right a few of the books' wrongs",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1ItWHplY3ZreGRmdUlOelVtTVo5M0gtWkFEVnFOMWpzUDJ0b0dadU5zNFd2cm1Semo4cnJ0TVVjT0hOZHpSQ2xsQlpLMXBzYXdRTjlIUmNpdkdkb3JhaTN4cTBydnlpck44a2lhbk4tWWhnQ1J6eDk4anIyMkZMQ09ySUV1cllVdTZERHBxTzZIdw?oc=5",
+   "fonte": "SFGATE",
+   "data": "2026-12-26T21:15:45+00:00",
+   "categoria": "livros"
+  },
+  {
    "titulo": "HBO’s new series is already the best Harry Potter offering since the books",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1ItWHplY3ZreGRmdUlOelVtTVo5M0gtWkFEVnFOMWpzUDJ0b0dadU5zNFd2cm1Semo4cnJ0TVVjT0hOZHpSQ2xsQlpLMXBzYXdRTjlIUmNpdkdkb3JhaTN4cTBydnlpck44a2lhbk4tWWhnQ1J6eDk4anIyMkZMQ09ySUV1cllVdTZERHBxTzZIdw?oc=5",
    "fonte": "SFGATE",
@@ -147,6 +245,20 @@
    "fonte": "O GLOBO",
    "data": "2026-12-26T21:00:00+00:00",
    "categoria": "geral"
+  },
+  {
+   "titulo": "Amaury Jr - Emma Watson, de Harry Potter, conclui mestrado em Oxford",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcVBHa3djNHBvQnlHSE51UGI5amNmMUg3U29CTUI3NFpjZ1FCcXhWdkdmMUhZOE9sZ0tSaXhyUm5OVEZJOFpHbUZwbG9hdnpxNnpwYWRXbnMtcWZnM3VZNkVuQVpUdkFvUU92aVlueUF6SzhCLVRrVUZXS0FGU3gxMTFLS1YtdGxGTHAtR290YmxvVkhPQlcxN2E4NEJkQ3hfc1F0MWJoTXpvdHNSYVQwazc2dF8td0c0?oc=5",
+   "fonte": "UOL",
+   "data": "2026-12-26T21:00:00+00:00",
+   "categoria": "geral"
+  },
+  {
+   "titulo": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5",
+   "fonte": "The Hollywood Reporter",
+   "data": "2026-12-26T20:59:13+00:00",
+   "categoria": "elenco"
   },
   {
    "titulo": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
@@ -289,6 +401,13 @@
    "categoria": "serie"
   },
   {
+   "titulo": "J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUaWwyNlJZREhSc085VGpKU19EeXNPb25tQ3JYbndnT0tnLWl1NzhnUVhGYjhzbENOdC15ci1mX2ljaE5zbkJtSGwzV01sdjJOYVo2S2RTeUNBWF9LQ0hTQ1hzQ1pHQQ?oc=5",
+   "fonte": "IMDb",
+   "data": "2026-12-26T19:10:57+00:00",
+   "categoria": "serie"
+  },
+  {
    "titulo": "The New ‘Harry Potter’ Show Is for the Readers",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oWUQtRklDdk1iWnpiUDFOTnoyNjlZTEtmckFPUTRPUzlLQ2p2MlVuZVo5Tm5FWk9SVW9SSUQ3ZWZhd1N1YlNDcHZBXzFTWUY3R29fb3dEd1FnZUdFTnJHdVJOdWN2Nko3MWdpVkF3YW1xNVVZQjFB?oc=5",
    "fonte": "The Free Press",
@@ -338,13 +457,6 @@
    "categoria": "serie"
   },
   {
-   "titulo": "J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJ4d3N3eE16REwtM2ZVYUhNY0ZhQUxzYm01Xzl3TGQtSWlmMkJQQzhiRXg4dTlYVzVYelMzbDhYeHFLRDlGb1dRUGRzbTM4TFhaVFhBNVJYM3RhUVU0REdhRkVvSkZTZ24zQVNOWTB1MVhLVHN5bXMtUkt4V09raFlXUVlIaHJaTmtrSmRreVRwZw?oc=5",
-   "fonte": "TV Insider",
-   "data": "2026-12-26T18:44:33+00:00",
-   "categoria": "serie"
-  },
-  {
    "titulo": "Harry Potter dá à HBO maior audiência no Reino Unido desde 2019",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekgtX1hBQkdyTk5BODhkWFpFWXdhWU1JOXdnbDJrelI2SEEzT3Iwc21wUmlzQ2V5TzdBQzIxeHNnZlpKdUFkY3FVUjltUk1OQVBMVE9nd1R4dXRwbjFtOUxheldudEU2N1Rxa3VyS0kzRXVtY3ZFYkpxQU5RSy1HdkJUanFUNFJqQ1dHZ0dhTjIzMjJUVEZ6c3YwRHA2aTFnd0hrNXd1U3JIQm8tQjkwa1lHM1ZFSWdid2c?oc=5",
    "fonte": "UOL",
@@ -357,6 +469,13 @@
    "fonte": "Globo",
    "data": "2026-12-26T18:38:30+00:00",
    "categoria": "elenco"
+  },
+  {
+   "titulo": "‘Harry Potter’ HBO Series Reception: Critics & Audience Reactions",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWlF0VXhtY0ZxUTJKbFl6NmNoMnhsYkZHLV9QV0cyb2ZiVF9TTXJGWEp6bEljSlFid2Y2eTdURmNMVTNwWXBqVnNaQ1V0RGN3M215SmFFWXdiTkQ0ZkkxanZpZDlmYldmQkNtdkdKMnVmbnlWMUg0alhaRUhSNXZwT0lDSExnQm9CeXFBQXBXONIBlAFBVV95cUxOT214TEYxbE9iWVpGaG1GM3A1czlJc1lzYmxvTGtRRnZ3YS1WRDZ3a0oteXctTWZma0JrZTlQeEsxSlA0ZWplMGZDWnZFTDcwTDhCN3RTeWFiY0N4anhjUXZabzFJS0hvODVsRVpqcENGckl2YVdXZnNXWW15LVpfRlVuRTFFYldXTVBaaTR2ZnBTX2Fu?oc=5",
+   "fonte": "Hollywood Life",
+   "data": "2026-12-26T18:29:00+00:00",
+   "categoria": "serie"
   },
   {
    "titulo": "J.K. Rowling Defends Snape Casting After Harry Potter Season 1 Premiere",
@@ -380,15 +499,15 @@
    "categoria": "serie"
   },
   {
-   "titulo": "Quem dubla Harry, Rony e Hermione na série: Luiz Gesteira, Guilherme Baleixo e Júlia Freitas",
-   "link": "https://potterish.com/quem-dubla-harry-rony-hermione-serie-harry-potter/",
+   "titulo": "Quantas pessoas viram a estreia de Harry Potter? No Reino Unido, 2,7 milhões no primeiro dia",
+   "link": "https://potterish.com/quantas-pessoas-viram-estreia-serie-harry-potter/",
    "fonte": "Potterish",
    "data": "2026-12-26T18:02:18+00:00",
    "categoria": "serie"
   },
   {
-   "titulo": "Quantas pessoas viram a estreia de Harry Potter? No Reino Unido, 2,7 milhões no primeiro dia",
-   "link": "https://potterish.com/quantas-pessoas-viram-estreia-serie-harry-potter/",
+   "titulo": "Quem dubla Harry, Rony e Hermione na série: Luiz Gesteira, Guilherme Baleixo e Júlia Freitas",
+   "link": "https://potterish.com/quem-dubla-harry-rony-hermione-serie-harry-potter/",
    "fonte": "Potterish",
    "data": "2026-12-26T18:02:18+00:00",
    "categoria": "serie"
@@ -721,125 +840,6 @@
    "fonte": "Men's Journal",
    "data": "2026-12-26T14:37:03+00:00",
    "categoria": "livros"
-  },
-  {
-   "titulo": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3NTN0ViNTl3MlZnWHA3R2E1MmVCZE5wUWJSN2hoSGpaYW1SeEYtZzJjOWl1cmlYNUhDX0syZU9vNEoxUjJyQWZpVXVSUkhFQTFvNEx6TUFianY5RUUtWGZlbXc5ck5iTzByTnhGLXNkX2xLVU43THhyczRySDJLYWp5bEQzampkTklSU2o4UjM5eW0xS205S3BLR1BRMWQ2?oc=5",
-   "fonte": "The New York Times",
-   "data": "2026-12-26T14:37:00+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "How many people watched the HBO Harry Potter premiere? BBC puts UK audience at 2.7 million",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFJVNVA0MnNWU1FoRFcxc0JfSnFiWVdXcVpRcW51bklHMk4wM083TldZajZPX1RWN0J5ZzY2SjJUX0NZX2U3TmNzNFlXLUhIdHZQclRSWFJieWR6YzlXeVdka0xTc3lXQkFMdXRFa0c2ZldHeVB2aTgyOGplWVp0UFR4MUhaOFBkV2FNQVNwUUUxNFdEVkY0eFQ5eldQVmdKeHozeG5HYnpTZUt1dXI4?oc=5",
-   "fonte": "Nacionale",
-   "data": "2026-12-26T14:10:38+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "‘Harry Potter’: veja curiosidades da trilha sonora da nova série",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xaTNJdjduYUtYVGFWejd0ZF93RkR1Q2JKN3czd3hKZXQ3ZU4zbnVRZGM2MkktTW0zV1VMMWNjY0tCNVFVZ01kTHZDSGJ3VkFMUnljNGpBbVA2S2JJM0JWSUhkcVZMS2lKd2E0bzM3U3FkZw?oc=5",
-   "fonte": "Billboard Brasil",
-   "data": "2026-12-26T14:03:14+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "Como a Fórmula 1 influenciou a nova série de Harry Potter",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDhWd0NheTdFR1lUal9rN1hvaHJZU3JrZkpSaUhuSmtUWVRZYzBPMl90eEdvaVlTUEUzTzBzaWJNaDRuaWlKZGZrb1hrRmFGNXZjbGZkSERVaE9ZWXdEbGRzZV9Fbnd2MlBGcVVRdE1SVVJjZEdaVkFoeHhFYWM2Y2cyOVAxX1gxaUZRSjNVYVdSZUUtMXFZaGtLUXcwYl9yazk5X3B1YzE?oc=5",
-   "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-   "data": "2026-12-26T13:57:07+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "HBO Max Crowns Harry Potter King of Streaming Following New Reboot",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWNzUENrVXY5UUZYS3VYWXZVOHFrVjhRZkJnaGpESXV0bWRvX3o4RnJvVUNFV3pobW5ZdXJLUUJHbzEwWGhGanNLQkw3eWFwT1NrSWlibE5RRUp1RFg3TTFRcWlmdzFPY05wcnZNOWhNNk85QzNoNjNndjExVEhTWFVINnRPbnZESWdzdUktTTVsaE9i?oc=5",
-   "fonte": "Collider",
-   "data": "2026-12-26T13:31:12+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "Exclusive: The set and production of the new Harry Potter series are nothing short of incredible",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZQy1XRUtIYU1kVWJHSGtjaHhWVnF2VE9KelVtem1tcTBRT20xcVQ2aDY3Y0xIQ2I0Z08tOFVYZTYxYWYyWkw0TW5QTVNJVk9CTlFzaS1MN2VfNFF0aVI4TjNNRnBfSmNtVVA4eWJCTzU?oc=5",
-   "fonte": "Digital Spy",
-   "data": "2026-12-26T13:31:11+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "12 diferenças entre a série de 'Harry Potter' da HBO e o primeiro filme",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hSF9EeHdobGVRRVJzOExBTEdZM2kzSTh2QVFwV3BOMk1xc1hOZHhZVVpnX1JqeUdtSVRxdjRQN0U0bmMzbm9WWGJHU0pIWjVlUlJnTzZWOU94aERoWEZvVWN3TXd5RVZuVEplN2lEb1ZCMnhYLVBuNDFHOA?oc=5",
-   "fonte": "Exame",
-   "data": "2026-12-26T13:10:11+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "J.K. Rowling elogia nova série de Harry Potter: “Desta vez, acertamos”",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1hmWHRPUmxxTmxvWW96eVNFX1I4RmVLTmdQOVBjUXpfNFJ6MVQ4RXlFM1JFTTZPODBpUlpYbTlzandQWVZZMnpVUWxNYjk5Ul9Kd1RCMEJrbnV3bVJsMmszN3lBMW1zczJhcHRpR3UwV2E2a3cwb3RjQ2VzbmFiLWdVNl9qR2xZUEZaeW54RG0zN2JfSGNrMlRZeEowYzczQjVZZ051WUR3M3pydEpvejR5UV9JRERR?oc=5",
-   "fonte": "Metrópoles",
-   "data": "2026-12-26T13:07:00+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "HBO’s ‘Harry Potter’ Debuts With A Surprising Rotten Tomatoes Score As The First Reviews Pour In",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaEhRR3ZjazhyN3Rxa21NU3l1cElJUV9TNjBnMFByMDRSR1BCNG1sOU9Udy1RMHRaWHJISS1ScG01UjhmN01lYnROZVY4djdvUGpvTXZKNEtuYmJhcE5SQm9pT0dSOFpGSmVJOF9fbjB6WXVQLVFzenFsZkpodFpMRWdaZU9GQ2hMRTktT2pDZ2ZVbUsxS29KNUh5bjE1X2w3ZndiTF9mY2d3blE5WEVsdFpaZ25IZVlxcS15bzRkbzd3SElibnoySXp5OWQxQTIxVzI2NVdEOUdPY0U?oc=5",
-   "fonte": "Forbes",
-   "data": "2026-12-26T13:00:00+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "HBO's Harry Potter Series Makes A Surprising Change To Hedwig",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FMW9VRmtuSVM2ZGxaR3pqT2FybGFoVzV0dmotUC1JQ1NhdlQ3WFgwcEtxSUppd1ItOXhDWUdwSmFKcTI2YThGX244eFZPRVFhRWVwb1FPNjFXRjZiMElzN1FldzFuYmJSZEpvSHNOdjR6TUVmTTNlZHl1MHZjdXc?oc=5",
-   "fonte": "SlashFilm",
-   "data": "2026-12-26T13:00:00+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "Harry Potter: Quando estreiam todos os episódios na HBO Max?",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUZZcmdRNnVrZVJHd3dZRzhDUWlrNl9vQ0hlOEFEVk82Ulo5eFdSdjNwNFhzamx0cjVmS0VtVW8wVHRDeWsyQWFDRDZ6dl9rYXFaQ0diTTZXNFdES3pEaVdtQnZfWWlQNGJ6NUVpQnc1Q1ByaWN6WXE5bmVWTWdlM3ktTTVBU3F0dUpWY0NfdmtHUDRndnVUNnZkXzlBb2ZuV1dfTdIBqgFBVV95cUxOd2RaSC1aZktDYlJ0QmhEblQxSmlVQThWOVV0TGs5RjM1RVNXNU15QUxhclBpMEYxODNGejhXVUlnbWg5bWlYV1VpczEwUjByYWExOTcwN2FWZ29OYkhlOGZnSW5OUE0zVlpfOUJiY3BXd3FZNzFZc2dLMWJ4SzU3TWY1eEdsbEdIQVlfZWtXbngzZEhiYzR0YWRTS0pjZUl0M2wzdVc0TGVWUQ?oc=5",
-   "fonte": "Observatório do Cinema",
-   "data": "2026-12-26T13:00:00+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "Does HBO's Harry Potter Reboot Live Up To The Hype?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVRKWk12T1ZreGphdnZYNm8xemlPWXdhSnVnc1c4NExCbVFURlZLTTZUWjVxVVJsSE0zdDhyUndBU2JKMzc2TktKZ1VIeXNPRURyZlEtZ01DdEJFNkhLRXFDeEY2bGlnMGtISHoxblhLeUtkMkh0bWIyMnJXZmRHTTBLamF5REV1UjBONHo0LVhZdHFmRlN3cnVB?oc=5",
-   "fonte": "ClutchPoints",
-   "data": "2026-12-26T12:59:53+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "Harry Potter | J.K. Rowling defende Paapa Essiedu como Snape: “A quantidade de melanina é irrelevante”",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbklDTVV1SHRGa19kcWZBclhKNUVqVWdfVmRtdUd5UE9GVXJacTVFWTRPOHE5aDJGYVZGNEZSMjk1S3ZXN0hKa2gwT1E0cm5ZUVJWMGVqVzdubFhaN3Y5cTM2c1NldThscjRCdVlsUnE4SFNvVTJta1lrSDRkRW9XVGlEUUNlaU9ERV9ZaHJDTjVVa2NYbFBrMTdaNURLZ1BJZVF4bXRCZFE2blFqWTVLYUg5bHcwWFV5Q1dB0gHAAUFVX3lxTFBHRTBXeU1IWWw3aTJRZldoOXdPTndoMjVwRGYyMVRRcGlBallwY2dHZ3hWMExIUUplYWp3TXktbW0tNTVyVGxLYUM5Q3FmUndrRXNmMVl5XzdZNTlqVDBENHBERVcxN094MmVqZ2toOXhmWlJycC1FWkZWSl93akkyWXVqV0dCdWhMM2lKU0otZWVkdnNyZmFoZ0hDb1VVVVF4c0ZxNUJNVlVaZ09qa19Pb3dTRTBvVDVoVHRoUmFLZg?oc=5",
-   "fonte": "O Vício",
-   "data": "2026-12-26T12:31:40+00:00",
-   "categoria": "elenco"
-  },
-  {
-   "titulo": "Dominic McLaughlin Met Daniel Radcliffe for a ‘Really Nice Chat’ About Playing Harry Potter (Exclusive)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSC1naXo4ZnQ3bkI5RERmN2docmR1bVNab251V1BndU0xZWRpd1FYcld5bmVCRWItZE1NbmJwcF9kR1c2MWw5SnE4ODFFelp2R1BUbkFpOEZXUWxCREJ2QWZpM2M4RVlFUmwzZ29ORjVWaWpRWHM0Y21LUEhfeUNjTmx3T21pU2RZR0pacGkwbFd3NmlfbjRSX3JlMWMwMXAxQkFRSDZsZ3kzUkYyQWpFRw?oc=5",
-   "fonte": "People.com",
-   "data": "2026-12-26T12:30:00+00:00",
-   "categoria": "elenco"
-  },
-  {
-   "titulo": "Harry Potter: HBO aposta alto em série com orçamento de superprodução de Hollywood",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG83OGllQ3pnS2luU1dYUjAyWURFSDNRQUdNRlVrT1NwSjZkSXpvXzBGZHZ4QVViaFdMeWVuZ3ZCUkdFQW5nbHQtbVlOenBqcVNMVEJlaUpENmZuZ1lLOWpKQUstY1JicFNFck9wMHF6cHgyUkF6anJOaGlscWhKbjkzWllnZ2lvYW42N2IzUU5yTmkzdUZyVTZydFFOMnpRT0w2NmJRSU1ZdWQzUGlKdVZ6QmdBdElOSkUtS00yamp6Qk3SAdcBQVVfeXFMUGZoY2tKS2doMGFuRnd0X2N2QlJTRm5jdlZ3V0txZlh1aW16MFJmSEQwYlFNR3JOcGlIZWswTld1UmpicVlSUHotWk1pZngybjRsal9RZGhYWjhZX0QwelJXd1lZc2FLMVowVFQ1RzJNUmZleE9HVlVvdDNwei1FZER1UHgtVUdMZ05kbmhXaW4zUDZONDJqUWVsa25rendfbFNlZndEaFAtMktfeFpsSjhrTWg3X2dtTDJvWWFDZVFidTJNNmVXNlZmX0FkRDJ0d05OWHNuZmc?oc=5",
-   "fonte": "Bloomberg Línea Brasil",
-   "data": "2026-12-26T12:20:26+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "'Harry Potter' episode release schedule: When does episode 3 come out?",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVpYWUprcjh1OTVUZ0tJeFQ4RFNWaUF0Ul9CeDl1clVvNS1NcVI4bWZPOG0tMHpKa0ExR3NOV3pLeGtKWkc1V0ZXNHRJdDVEU1NwZEFXT1JyajduSE1ieFZaMlBiV1JWV0thZnltQmR2V0gzRTZsRXRjc2pWSUdDTGtsQ2JlTERXSFpOYjE5b21jUjRlOGR0RHFNbk96OHpTZ1FtWDYySjBTcUowNm1FdA?oc=5",
-   "fonte": "Türkiye Today",
-   "data": "2026-12-26T12:02:00+00:00",
-   "categoria": "serie"
-  },
-  {
-   "titulo": "Nova série de 'Harry Potter' divide a crítica; veja avaliações da estreia",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0VVdHOVRJZy1JMUhUcmUwV05sRnJudjR3bVlRNzNfNk01TmJQNW9SdjlfNDBPNDVCakM0TXIyX2NMUnFOaGJNcXNISDM2QVBGS0lrLUUyQ1Vfd2YwQUZHamZ3MGxCS3pfaVBnb3hXOA?oc=5",
-   "fonte": "Exame",
-   "data": "2026-12-26T11:55:37+00:00",
-   "categoria": "serie"
   }
  ]
 }
